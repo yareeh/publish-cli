@@ -1,2 +1,11 @@
 publish-cli
 dist/
+coverage.out
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+credentials.json
